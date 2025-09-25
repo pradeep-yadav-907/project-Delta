@@ -15,7 +15,7 @@ const seedDB = async () => {
 
     const dataWithOwner = initData.data.map((obj) => ({
         ...obj,
-        owner: "68b900014a5c39f1a7bbc784", // 👈 yaha apna User _id daalo
+        owner: "68b900014a5c39f1a7bbc784",
     }));
 
     await Listing.insertMany(dataWithOwner);
