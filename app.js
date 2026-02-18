@@ -93,7 +93,7 @@ app.use("/listings/:id/reviews", reviewRouter);
 app.use("/", userRouter);
 
 // -------------------- 404 Handler --------------------
-app.all("*", (req, res, next) => {
+app.all("/listings", (req, res, next) => {
     next(new ExpressError(404, "Page Not Found"));
 });
 
